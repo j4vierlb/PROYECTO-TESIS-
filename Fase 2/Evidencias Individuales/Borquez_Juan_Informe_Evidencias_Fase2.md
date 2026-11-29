@@ -3,6 +3,10 @@
 Proyecto: Kill Bichos IA. Corte de las evidencias: 21 de octubre de 2026.
 Recopilación preparada para publicación: 22 de octubre de 2026.
 
+Las secciones 1 a 8 conservan ese corte histórico. El seguimiento al final,
+actualizado el 29/11/2026, registra las pruebas físicas y el estado posterior
+del acta; sustituye los pendientes de octubre solo en el alcance que describe.
+
 Este índice reúne desarrollo, correcciones, pruebas y documentación del panel
 web, y la preparación de la aplicación existente para Android. Complementa los
 entregables Word; no sustituye los formatos exigidos por la asignatura ni una
@@ -243,3 +247,47 @@ Antes de publicar se comprueban enlaces locales, hashes de las capturas,
 separación debug/release y archivos seleccionados por commit. El enlace a la
 autoevaluación apunta a su commit original publicado en `main`, preservando
 la trazabilidad de esa actualización tras integrarla en `juan`.
+
+## Seguimiento de las pruebas físicas al 29 de noviembre de 2026
+
+El APK `1.0.0+7`, compilado el 24/11 con Maps y API HTTPS, fue instalado por
+Juan en el Redmi 15C. La [sesión física](../Evidencias%20Proyecto/pruebas/android_redmi_2026-11-26/README.md)
+y la [revisión de archivos](../Evidencias%20Proyecto/pruebas/android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md)
+recogen las pruebas del 26/11 y la cuenta desactivada del 28/11. Se recuperaron
+12 originales válidos: nueve videos y tres fotos. Se publicaron nueve copias de
+video y 32 imágenes: las tres fotos y 29 fotogramas derivados.
+
+Los archivos acreditan agenda a las 17:00, navegación de Google Maps, marcador,
+altas de trampas, catálogo actualizado de plagas, fotografía, reapertura y
+croquis de consulta. Se observan cuatro cambios offline y envío automático.
+En el video 6 aparece Enviando cambios cerca de 00:24 y la franja desaparece
+cerca de 00:31. Juan reportó unos 20 s; la API corroboró estado, nota, T-04 y foto.
+Aplicación única, orden y reintentos requieren los logs de Javier.
+
+Se registró la preparación del conflicto y el estado final Completada por API.
+Falta el video 4 para verificar el aviso comunicado por Juan y el video 14 del
+login/logout manual. El video del 28/11, 23:03–23:04, acredita desactivar/reactivar
+en Chrome del Redmi, rechazo de ingreso y acceso recuperado en la app. El HTTP
+requiere logs. La prueba de Chrome cubre Agenda/Equipo parcialmente, sin
+certificar las demás secciones ni alta/edición de técnicos.
+
+Se conserva el alcance histórico de las limitaciones de octubre. Los nuevos
+resultados se refieren a un teléfono físico y el servidor HTTPS, con los límites
+descritos. La versión de Android y el commit del backend siguen por confirmar.
+Las copias omiten audio y ocultan contraseña, conversaciones y ubicación actual;
+los originales están fuera de Git y los hashes se conservan en el manifiesto.
+El [aporte final](Informe_final_Panel_Android_Pruebas_Borquez_Juan.md) y el
+[anexo del plan 07](../Evidencias%20Proyecto/Evidencias%20de%20documentacion/07_Anexo_Pruebas_Android_2026-11-29.md)
+recogen el estado actualizado.
+
+Los Word 07 y 10 se actualizaron el 29/11 y se revisaron visualmente, con siete
+y tres páginas respectivamente. Incluyen este recorrido físico, el corte de
+205 pruebas Flutter del 24/11 y la corrida de 288 pruebas de backend de Javier
+desde clon limpio, sin sumarlos a los cortes históricos como casos distintos.
+
+La [copia pública del acta firmada](../Evidencias%20Proyecto/Evidencias%20de%20documentacion/11_Acta_Validacion_Cliente_Firmada_copia_publica.docx)
+ya registra la aprobación global del MVP demostrado presencialmente el 04/11.
+Indica que el original firmado el 17/11 fue entregado al docente; no publica
+la firma manuscrita. Los nueve escenarios siguen sin resultado individual.
+Por ello, la aceptación formal ya no se mantiene como pendiente en el estado
+actual, y tampoco se atribuye a esa sesión la validación de cambios posteriores.

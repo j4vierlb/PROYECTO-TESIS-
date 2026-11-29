@@ -1,0 +1,18 @@
+{
+  "fecha_preparacion_chile": "2026-11-24",
+  "version": "1.0.0+7",
+  "versionCode": 7,
+  "paquete": "com.killbichosia.app_movil",
+  "variante": "release con firma de desarrollo",
+  "arquitectura": "arm64-v8a",
+  "api": "https://killbichos-api.duckdns.org",
+  "maps_habilitado": true,
+  "commit": "aa648eb595f8be019ea480f4b6e7e4a8beab3690",
+  "sha256": "cf18c16974ff4f5f0041ffa15fbf02750980f93a35124c04e0ee05d89cd3e08e",
+  "tamano_bytes": 20019823,
+  "certificado_sha256": "d3d7944985fdd551c3a6d60a7b8b524c62d52177a97a0d27b26681bce6036ccd",
+  "firma_igual_al_apk_1_0_0_6": true,
+  "pruebas_flutter": 205,
+  "recorrido_redmi_nueva_version": "Pendiente de ejecutar",
+  "comprobacion_logs_servidor": "Pendiente de Javier"
+}

@@ -1,0 +1,34 @@
+{
+  "observacion_utc": "2026-11-27T01:55:51.975463+00:00",
+  "observacion_chile": "2026-11-26T22:55:51.975463-03:00",
+  "visita_id": "947e4a44-71d9-42b7-9144-7996a25d4200",
+  "estado_servidor": "agendada",
+  "notas_servidor": "QA-REDMI-20261126 · Visita sintética para login, agenda, navegación, marcador, croquis y sincronización offline. Ubicación pública de referencia.",
+  "croquis_http": 200,
+  "croquis_id": "8d3bb2fa-32bc-45b4-960a-59de7bf698bd",
+  "dispositivos": [
+    {
+      "id": "24c5e470-d4a1-48bd-a8a5-d3d9edd5103d",
+      "codigo": "T-01",
+      "tipo": "cebadero",
+      "estado": "retirado",
+      "tiene_foto": false
+    },
+    {
+      "id": "c0926f35-286b-49dc-b323-55e7d9c787f4",
+      "codigo": "T-02",
+      "tipo": "cebadero",
+      "estado": "retirado",
+      "tiene_foto": false
+    },
+    {
+      "id": "46886007-af98-4cfe-8ea6-d63060830b23",
+      "codigo": "T-03",
+      "tipo": "cebadero",
+      "estado": "retirado",
+      "tiene_foto": true
+    }
+  ],
+  "declaracion_juan": "Sin conexión · 4 cambios por enviar",
+  "momento": "Antes de solicitar a Juan que recupere la conexión"
+}

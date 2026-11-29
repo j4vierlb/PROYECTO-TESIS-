@@ -1,0 +1,14 @@
+{
+  "observacion_utc": "2026-11-27T02:05:11.043701+00:00",
+  "observacion_chile": "2026-11-26T23:05:11.043701-03:00",
+  "visita_id": "947e4a44-71d9-42b7-9144-7996a25d4200",
+  "estado_servidor": "completada",
+  "notas_servidor": "QA-REDMI-20261126 · Visita sintética para login, agenda, navegación, marcador, croquis y sincronización offline. Ubicación pública de referencia. Nota de Prueba Offline. Nota de prueba offline 2.",
+  "nota_previa_conservada": true,
+  "marcador_conflicto_presente": false,
+  "cantidad_trampas": 4,
+  "cantidad_fotos": 2,
+  "declaracion_juan": "Pulsó Completar visita en modo avión. Al reconectar, la app mostró un mensaje de que el servidor ya la había terminado. Ahora aparece completada.",
+  "secuencia_y_mensaje_literal": "Pendientes de revisar en la grabación",
+  "contador_final_de_pendientes": "Pendiente de confirmar por Juan"
+}

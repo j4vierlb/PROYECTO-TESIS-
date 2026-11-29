@@ -1,6 +1,6 @@
 # Informe final del panel web Android documentación y pruebas
 
-**Responsable del aporte** Juan Francisco Bórquez. **Actualizado** 14 de noviembre de 2026.
+**Responsable del aporte** Juan Francisco Bórquez. **Actualizado** 29 de noviembre de 2026.
 
 Este aporte describe el panel administrativo y el agendamiento, la preparación
 y las mejoras de Android, la documentación y las comprobaciones de calidad de
@@ -12,6 +12,11 @@ pruebas automatizadas citado en este aporte es del 05/11/2026, con **251 pruebas
 backend, 191 de frontend y 204 de Flutter aprobadas**, y ocho comprobaciones de
 navegador en una base aislada. El 13 y 14 de noviembre se registraron pruebas
 en el Redmi 15C contra el servidor HTTPS.
+El 24/11 se compiló el APK `1.0.0+7` y se aprobaron 205 pruebas Flutter de ese
+corte. El 26/11 se repitieron pruebas físicas y consultas del servidor; el 28/11
+se revisaron dos videos y una foto y se documentó la cuenta desactivada.
+La revisión del 29/11 amplió el respaldo a nueve videos y tres fotos originales,
+con sus copias para el repositorio y sus límites descritos en la sección 5.
 
 ## 1 Relevancia del proyecto
 
@@ -135,6 +140,11 @@ El APK `1.0.0+5` se compiló para las pruebas en la red local. Para el Redmi se
 generó el APK de desarrollo `1.0.0+6` con Maps activo, la misma firma y la API
 HTTPS de Kill Bichos como destino. La bitácora registra la huella del archivo.
 
+El 24/11 se compiló el APK `1.0.0+7` desde `aa648eb595f8be019ea480f4b6e7e4a8beab3690`,
+con `API_BASE_URL=https://killbichos-api.duckdns.org` y Maps activo. Juan confirmó
+su instalación. Los ensayos posteriores conservan los identificadores de la
+visita, las instantáneas del servidor y el material visual en su propia carpeta.
+
 ### 4 5 Documentación
 
 Se actualizaron los once Word de Fase 2 que cubren inicio, backlog, Definition of
@@ -144,8 +154,10 @@ geocodificación en Chile y recuperación de contraseña.
 
 Se corrigieron referencias que presentaban como futuras capacidades ya
 implementadas y se conservaron los resultados históricos con sus fechas. Los
-documentos se renderizaron para revisar tablas y paginación. El acta preparada
-contiene nueve escenarios para completar durante la sesión de la empresa.
+documentos se renderizaron para revisar tablas y paginación. El 29/11 se
+actualizaron los Word 07 y 10 con las pruebas físicas, sus fuentes y límites.
+El acta pública registra aprobación global del MVP demostrado el 04/11; sus
+nueve escenarios conservan la indicación «Sin registro individual».
 
 ## 5 Evidencias y resultados
 
@@ -157,18 +169,41 @@ contiene nueve escenarios para completar durante la sesión de la empresa.
 | Navegador | 8/8 el 05/11/2026 | Edge con API real y base aislada a 1440 y 390 px. Alta, edición, desactivación y reactivación de técnicos. |
 | Redmi físico | Prueba reportada el 13 y 14/11/2026 con el APK 1.0.0+6 | Inicio de sesión, agenda, croquis con pin, dos trampas con fotos y retiro. Juan declaró haber agregado una trampa sin conexión y luego haberse reconectado. El Redmi mostró dos cambios pendientes. |
 | Servidor | Actividad del 13/11. Trampas y fotos verificadas el 14/11 | En el servidor se registró actividad de inicio de sesión y de agenda el 13/11. No se pudo asociar esa actividad a un dispositivo concreto. El panel mostró T-01 y T-02 retiradas y cargó ambas fotos. Javier corroboró las altas, los archivos de las fotos y el estado final en el servidor. La ejecución única de los cambios offline quedó sin verificar tras perderse los logs de peticiones durante un reinicio del backend. |
+| Flutter y APK nuevos | 205/205 el 24/11, APK 1.0.0+7 | URL HTTPS, Maps, firma, paquete y hash verificados. Este corte se conserva aparte del 05/11. |
+| Backend desde clon limpio | 288/288 el 24/11, ejecutadas por Javier | Registro y log en pruebas/clon_limpio_2026-11-24. Bases PostGIS desechables y commit aa648eb; no es una nueva corrida realizada al editar estos documentos. |
+| Offline del Redmi | Ensayo del 26/11; videos revisados al 29/11 | Cuatro pendientes comprobados; envío automático visible cerca de 00:24 a 00:31 del video 6. Juan reportó unos 20 s. API corroboró En curso, nota, T-04 y foto. Aplicación única y orden pendientes de logs. |
+| Croquis del APK 1.0.0+7 | Revisión ampliada al 29/11 | Agenda a las 17:00, Agendada y después Completada. Altas, catálogo actualizado de plagas, fotografía guardada, reapertura con fotos y consulta del croquis completado, mapa, pin y subtítulos. |
+| Cuenta desactivada y Chrome del Redmi | Video del 28/11, 23:03–23:04 del teléfono | Desactivar/reactivar desde Equipo, regreso de la app al login, rechazo con «Usuario o clave incorrectos» y nuevo ingreso correcto. Prueba física parcial de Agenda/Equipo; no acredita alta/edición ni otras secciones. HTTP de las peticiones por corroborar. |
 
 Las suites evolucionaron y comparten casos. Los cortes históricos se consultan
 por separado y los resultados de laboratorio se relacionan con el entorno y la
 versión que los produjeron.
+
+La [revisión de evidencias del Redmi](../Evidencias%20Proyecto/pruebas/android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md)
+identifica archivos, tiempos y alcance de cada caso. Al 29/11 se recuperaron
+12 originales válidos de 14: nueve videos y tres fotos. Se publicaron nueve
+copias de video y 32 imágenes, incluidas 29 extraídas de los videos. Faltan dos
+videos para revisar logout manual y resolución del conflicto. La preparación
+de la nota offline y el estado final Completada sí están respaldados.
+
+Las copias omiten audio y ocultan entrada de contraseña, conversaciones de
+otras cuentas y ubicación actual del teléfono. El HTTP de cuenta desactivada,
+el orden y la aplicación única de escrituras requieren los logs de Javier.
+La versión de Android y el commit del backend están por confirmar. SRV-11 se
+registra No aplica al despliegue, porque SMTP no está configurado. El
+[anexo del plan 07](../Evidencias%20Proyecto/Evidencias%20de%20documentacion/07_Anexo_Pruebas_Android_2026-11-29.md)
+actualiza los resultados de AND-01 a AND-06 y WEB-FIS-01/02.
 
 La primera repetición del backend del 05/11 detectó 19 errores por falta de Node
 en el contenedor de pruebas. Después de preparar ese entorno, la ejecución
 completó las 251 pruebas. Los cambios de red también requirieron recompilar el
 APK para mantener su dirección de backend coherente con la del computador.
 
-La validación del cliente se completará mediante la sesión con Rodrigo Quiroga,
-los resultados por escenario y el acta correspondiente.
+La [copia pública del acta](../Evidencias%20Proyecto/Evidencias%20de%20documentacion/11_Acta_Validacion_Cliente_Firmada_copia_publica.docx)
+registra la demostración presencial del 04/11 y la aprobación global del MVP
+por Rodrigo Quiroga, CEO. Su nota indica que el original firmado el 17/11 fue
+entregado al docente. Los nueve escenarios figuran «Sin registro individual»;
+esa aprobación no certifica por separado las pruebas posteriores del Redmi.
 
 ## 6 Aprendizajes y proyección profesional
 
@@ -195,5 +230,6 @@ de Juan al integrar el informe grupal.
 - [Validación contra el servidor](../Evidencias%20Proyecto/pruebas/cierre_fase2_2026-11-05/validacion_servidor.md).
 - [Documentación del panel](../Evidencias%20Proyecto/frontend/README.md).
 - [Preparación y cortes de Android](../Evidencias%20Proyecto/app-movil/ANDROID.md).
+- [Ensayo y evidencias Android del 26 y 28/11](../Evidencias%20Proyecto/pruebas/android_redmi_2026-11-26/README.md).
 - [Entregables Word de Fase 2](../Evidencias%20Proyecto/Evidencias%20de%20documentacion/).
 - [PR #38](https://github.com/j4vierlb/PROYECTO-TESIS-/pull/38).

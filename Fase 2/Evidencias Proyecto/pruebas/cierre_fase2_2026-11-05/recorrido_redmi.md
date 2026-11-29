@@ -1,23 +1,28 @@
 # Recorrido físico de cierre en Redmi
 
-**5 de noviembre de 2026.** Redmi 15C de Juan, APK de pruebas `1.0.0+5` y
-computador en la misma red. La comprobación física se registra por paso y queda
-separada de las pruebas automatizadas y del viewport móvil emulado.
+**Plan original del 5 de noviembre de 2026. Seguimiento actualizado el 29/11.**
+El plan inicial usaba el APK `1.0.0+5` y el computador en la misma red. La prueba
+remota del 13 y 14/11 usó `1.0.0+6` contra el servidor HTTPS. La tabla siguiente
+recoge la evidencia disponible y el seguimiento de las pruebas del APK `1.0.0+7`
+del 26 y 28/11. La [preparación del 24/11](../android_servidor_2026-11-24/README.md)
+identifica el APK; la [nueva sesión](../android_redmi_2026-11-26/README.md) y su
+[revisión de videos](../android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md)
+conservan los resultados y sus límites.
 
-Usar la visita de prueba **Cliente QA Cierre Android**, asignada al técnico de
-prueba. Abrir la agenda y el croquis con conexión antes del ensayo offline.
-Registrar cambios y fotos de prueba, sin datos de clientes reales.
+Para una nueva ejecución, usar una visita sintética abierta y asignada al
+técnico de prueba. Abrir la agenda y el croquis con conexión antes del ensayo
+offline. La visita local del 05/11 queda como antecedente de esa fecha.
 
 | ID | Comprobación | Resultado físico |
 | --- | --- | --- |
-| AND-01 | Abrir `/docs` desde el teléfono e iniciar sesión en el APK con el técnico de prueba. | Por registrar |
-| AND-02 | Abrir agenda, seleccionar la visita QA y revisar estado y hora. | Por registrar |
-| AND-03 | Abrir croquis, verificar mapa y pin del cliente, y agregar una trampa. | Por registrar |
-| AND-04 | Tomar una foto de prueba, guardarla y comprobarla al reabrir el croquis. | Por registrar |
-| AND-05 | Cortar la conexión, comprobar «Sin conexión» y guardar una trampa o nota pendiente. | Por registrar |
-| AND-06 | Reconectar, comprobar que baja el contador de pendientes y que el cambio aparece una sola vez. | Por registrar |
-| WEB-FIS-01 | En Chrome del Redmi, entrar a la vista de pruebas, revisar Agenda, Clientes, WhatsApp y Equipo, y comprobar que se pueden operar los controles. | Por registrar |
-| WEB-FIS-02 | Crear o editar un técnico de prueba en Equipo y revisar el formulario y la confirmación. | Por registrar |
+| AND-01 | Abrir `/docs` desde el teléfono e iniciar sesión en el APK con el técnico de prueba. | Parcial para el caso completo. Ingreso técnico comprobado en RED-09 el 28/11. `/docs` remoto desde el Redmi no aparece en los archivos revisados. Login/logout manual del 26/11 reportado por Juan; video 14 sin recuperar. |
+| AND-02 | Abrir agenda, seleccionar la visita QA y revisar estado y hora. | Pasó, comprobado en fotos y video: `QA Redmi 26-11-2026`, fecha 26/11, 17:00, Agendada, y apertura del detalle. Después Completada. [Agenda inicial](../android_redmi_2026-11-26/capturas/02_agenda_agendada_2207.jpeg) y [detalle](../android_redmi_2026-11-26/capturas/02_detalle_agendada_2214.jpeg). |
+| AND-03 | Abrir croquis, verificar mapa y pin del cliente, y agregar una trampa. | Pasó en el APK 1.0.0+7: videos 9, 8 y 7 muestran mapa, pin y altas. Catálogo actualizado de plagas y subtítulos visibles. [Registro RED-08](../android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md). Se conserva el antecedente del 14/11 debajo. |
+| AND-04 | Tomar una foto de prueba, guardarla y comprobarla al reabrir el croquis. | Pasó. Video 8: Foto de T-03 guardada. Video 7: fotografía de T-04 offline. Videos 5 y 2: entrada al croquis y consulta de ambas fotos. API del 26/11 confirma dos fotos. [Reapertura](../android_redmi_2026-11-26/capturas/08_reapertura_fotos_t03_t04.png). |
+| AND-05 | Cortar la conexión, comprobar «Sin conexión» y guardar una trampa o nota pendiente. | Pasó, comprobado en el video 7 del 26/11: modo avión, inicio de visita, alta, foto y nota; «Sin conexión · 4 cambios por enviar». [Video](../android_redmi_2026-11-26/videos/05_cuatro_cambios_offline.mp4). |
+| AND-06 | Reconectar, comprobar que baja el contador de pendientes y que el cambio aparece una sola vez. | Parcial para el requisito completo. Video 6 acredita envío automático, cerca de 00:24 a 00:31, y desaparición de la franja. API antes/después acredita estado, nota, nueva T-04 y foto. Aplicación única y orden pendientes de logs. [Video](../android_redmi_2026-11-26/videos/06_sincronizacion_automatica.mp4). |
+| WEB-FIS-01 | En Chrome del Redmi, abrir el panel remoto, revisar Agenda, Clientes, WhatsApp y Equipo, y comprobar que se pueden operar los controles. | Parcial, prueba física del 28/11: Chrome muestra Agenda y Equipo; se desactiva y reactiva al técnico. Clientes, WhatsApp y los demás controles no aparecen en los archivos revisados. [Revisión](../android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md). |
+| WEB-FIS-02 | Crear o editar un técnico de prueba en Equipo y revisar el formulario y la confirmación. | Alta/edición sin evidencia en los archivos revisados. La desactivación/reactivación desde Chrome del Redmi sí está comprobada el 28/11 y pertenece a RED-09. No sustituye este caso de alta/edición. |
 
 Para cada fallo, anotar hora, versión, pantalla, acción, mensaje observado,
 pasos de reproducción y si se repitió. Una captura puede acompañar el resultado
@@ -47,7 +52,11 @@ Falló o Bloqueado según lo observado. Mantener Por registrar hasta ejecutar.
 | Fallos | Acción, mensaje, pasos y si se pudo repetir |
 
 La comprobación contra el servidor tiene su
-[plan y registro propios](validacion_servidor.md).
+[plan y registro propios](validacion_servidor.md). Los estados de la tabla
+anterior se actualizaron el 29/11 a partir de los antecedentes que siguen y de
+la [revisión de nueve videos y tres fotos](../android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md).
+Falta recuperar dos videos del álbum y corroborar con Javier el orden y la
+aplicación única de los cambios offline. La versión de Android sigue por indicar.
 
 ## Prueba con el servidor del 14 de noviembre de 2026
 
