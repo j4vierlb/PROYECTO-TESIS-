@@ -4,7 +4,7 @@ Presentación final del proyecto Kill Bichos IA.
 
 ## Contenido
 
-- `Evidencias Grupales/`: la presentación final en español y en inglés, y el video con la demostración del sistema funcionando (el cliente escribe por WhatsApp, la visita aparece en el panel, el técnico trabaja en la app).
+- `Evidencias Grupales/`: la presentación final en español, y el video con la demostración del sistema funcionando (el cliente escribe por WhatsApp, la visita aparece en el panel, el técnico trabaja en la app).
 - `Evidencias Individuales/`: los diarios de reflexión de la fase (3.1), uno por integrante.
 
 ## Dónde está el resto
