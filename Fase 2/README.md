@@ -106,16 +106,17 @@ La carpeta `Evidencias Proyecto/Evidencias de documentacion` contiene:
 
 Product Vision y Product Backlog se mantienen como artefactos de planificación del equipo y deben revisarse junto con estos documentos cuando cambie el alcance.
 
-## Estado al cierre (26 de noviembre de 2026)
+## Estado al cierre (26 de noviembre de 2026, actualizado el 30 de noviembre)
 
 Solo datos verificados. Las secciones con fecha anterior de este archivo son registro histórico.
 
 - **Pruebas automáticas:** panel 193/193, app 205/205 y backend 288/288, para un total de 686. El backend se ejecutó completo en un clon limpio de `main` el 24 de noviembre de 2026, con dos bases PostGIS aisladas, en 59,9 s y sin pruebas omitidas ([evidencia](Evidencias%20Proyecto/pruebas/clon_limpio_2026-11-24/README.md)).
 - **Script `pruebas/ejecutar_pruebas.py`:** 32/32 aprobados. El último resultado guardado es del 21 de octubre de 2026, 23:04 ([resultado](Evidencias%20Proyecto/pruebas/resultados_2026-10-21_2304.md)), con carga de 50 solicitudes y 10 usuarios simultáneos, p95 menor a 2 s y 0 errores. No se volvió a ejecutar después de esa fecha.
 - **Aislamiento entre empresas:** 30/30. El 20 de octubre dio 22/30 y se corrigió en el PR #14.
-- **Pull requests al 24 de noviembre:** 61 integrados (Javier 34, Juan 16, Pedro 11). Cerrados sin integrar: #3, #49, #56, #57, #58 y #59. Abierto: #68.
-- **Commits:** 176, 97 y 40 según la página de contributors de GitHub; sin contar merges en `main`, 127, 91 y 39.
-- **Modo offline en iPhone (16 de noviembre de 2026):** 6 cambios sincronizados en 7 s, con un solo dispositivo y sin prueba de conflicto. La prueba en Android (Redmi) es parcial.
+- **Pull requests al 30 de noviembre (hasta el #70):** 63 integrados (Javier 35, Juan 17, Pedro 11); 41 con revisión aprobada de otro integrante y 22 sin revisión registrada. Cerrados sin integrar: #3, #49, #56, #57, #58, #59 y #68. Al 24 de noviembre eran 61 integrados y 39 con revisión.
+- **Commits (al 24 de noviembre):** 176, 97 y 40 según la página de contributors de GitHub; sin contar merges en `main`, 127, 91 y 39.
+- **Modo offline en iPhone (16 de noviembre de 2026):** 6 cambios sincronizados en 7 s, con un solo dispositivo y sin prueba de conflicto.
+- **Modo offline en Android (Redmi, 26 de noviembre de 2026):** cuatro cambios sin conexión enviados automáticamente. En los registros del servidor consta que cada uno se aplicó una sola vez y en orden, y que un cambio hecho sin conexión sobre una visita cerrada desde el panel no llegó al servidor. El aviso de conflicto y el cierre de sesión manual los reporta Juan, sin video recuperado. Detalle en `Evidencias Proyecto/pruebas/android_redmi_2026-11-26/` y en el Registro de cierre.
 - **Acta de validación:** firmada el 17 de noviembre de 2026.
 - **Ruta del script de pruebas:** desde el 26 de noviembre de 2026 el script está en `Fase 2/Evidencias Proyecto/pruebas/ejecutar_pruebas.py` (antes `pruebas/ejecutar_pruebas.py` en la raíz). Los documentos 07 y 2.4, que son fotos anteriores a esa fecha, citan la ruta antigua; el comando es el mismo con la ruta nueva.
 - **Limitaciones conocidas:** [Registro de cierre del 26 de noviembre de 2026](Evidencias%20Proyecto/Evidencias%20de%20documentacion/Registro_cierre_2026-11-26.md).

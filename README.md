@@ -24,7 +24,7 @@ PROYECTO-TESIS-/
 │   ├── Evidencias Individuales/    # diarios y aportes de cada integrante
 │   └── Evidencias Proyecto/        # el código y la documentación técnica (detalle más abajo)
 ├── Fase 3/                 # cierre y presentación final
-│   ├── Evidencias Grupales/        # presentación final (español e inglés), video de la demostración y deploy/ (HTTPS con Caddy)
+│   ├── Evidencias Grupales/        # presentación final (en español), video de la demostración y deploy/ (HTTPS con Caddy)
 │   └── Evidencias Individuales/    # diarios de reflexión de la fase
 └── Fase 2/Evidencias Proyecto/
     ├── Evidencias de documentacion/  # sprints, diseño, plan de pruebas, manual técnico, trazabilidad
