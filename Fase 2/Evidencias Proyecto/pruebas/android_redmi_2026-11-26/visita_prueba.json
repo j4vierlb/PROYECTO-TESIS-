@@ -1,0 +1,16 @@
+{
+  "creacion_o_comprobacion_chile": "2026-11-26T21:56:07.999374-03:00",
+  "api": "https://killbichos-api.duckdns.org",
+  "cliente_nombre": "QA Redmi 26-11-2026",
+  "cliente_id": "d157b9e7-163d-4f0a-ac22-95a43e6e23eb",
+  "visita_id": "947e4a44-71d9-42b7-9144-7996a25d4200",
+  "operador_id": "33333333-3333-3333-3333-333333333333",
+  "operador_email": "tecnico1@killbichos.cl",
+  "fecha_hora_chile": "2026-11-26T17:00:00-03:00",
+  "estado": "agendada",
+  "origen": "manual",
+  "nota_inicial": "QA-REDMI-20261126 · Visita sintética para login, agenda, navegación, marcador, croquis y sincronización offline. Ubicación pública de referencia.",
+  "direccion_referencia": "Plaza Ñuñoa, Ñuñoa, Santiago, Chile",
+  "cliente_y_visita_sinteticos": true,
+  "verificado_por": "GET /panel/visitas con fecha del 26/11/2026"
+}

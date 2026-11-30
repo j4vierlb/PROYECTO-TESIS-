@@ -1,0 +1,467 @@
+{
+  "fecha_revision": "2026-11-29",
+  "rama": "juan",
+  "fuente": "Album de 3 fotos y 11 videos del chat de Juan consigo mismo en WhatsApp Desktop; recuperacion individual mediante Guardar como.",
+  "archivos_recuperados_del_album": 12,
+  "archivos_del_album_pendientes_de_recuperar": 2,
+  "originales": [
+    {
+      "posicion_album": 1,
+      "archivo_local": "01_cuenta_desactivada.mp4",
+      "sha256": "263e01a9f9397e9980ec68755c829d1deb8cbe7cfde898f16c02ba4a3355203f",
+      "bytes": 13878974,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 93.478
+    },
+    {
+      "posicion_album": 2,
+      "archivo_local": "02_galeria.mp4",
+      "sha256": "4a906d06ac54b7b529abd2d9a6e9a9cd5eaff3bee9f14faad3af602153beb343",
+      "bytes": 6244804,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 28.573
+    },
+    {
+      "posicion_album": 3,
+      "archivo_local": "03_galeria.jpeg",
+      "sha256": "0f4c6d663d92178653c067bc64d86728dfe8d814ac15fa74af3a7e93986153e8",
+      "bytes": 188094
+    },
+    {
+      "posicion_album": 5,
+      "archivo_local": "05_conflicto.mp4",
+      "sha256": "6c305fe7e28014b8f470fd117b3d8c6960ac2e2af972eb42c2b5ee1af5762166",
+      "bytes": 7057210,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 41.087
+    },
+    {
+      "posicion_album": 6,
+      "archivo_local": "06_sincronizacion.mp4",
+      "sha256": "7b7eb1b9fb673c1ee29a21289d58f40ca3a9c675214ae8a20b5489bffe725f93",
+      "bytes": 2798856,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 34.893
+    },
+    {
+      "posicion_album": 7,
+      "archivo_local": "07_galeria.mp4",
+      "sha256": "04bb280e921a6336c69205dfa6eea959dc820af5869dff14936d95d4a4bf08a1",
+      "bytes": 12160720,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 65.689
+    },
+    {
+      "posicion_album": 8,
+      "archivo_local": "08_galeria.mp4",
+      "sha256": "7f92a17bd09ea8d9045b1c47e7c4747445d265e6857aec607ca5eb14d6b53ca2",
+      "bytes": 12936610,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 81.004
+    },
+    {
+      "posicion_album": 9,
+      "archivo_local": "09_galeria.mp4",
+      "sha256": "d3aa4e34a9d16fb048c424adcbafddffc0910b839ce2469c2ed2f81ed3bfac1b",
+      "bytes": 6256382,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 26.462
+    },
+    {
+      "posicion_album": 10,
+      "archivo_local": "10_galeria.mp4",
+      "sha256": "8a4eb9b5730d6916d689781fd737adc9b8eb3482d32f82fe4f6cfe9e423d746d",
+      "bytes": 4013188,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 23.826
+    },
+    {
+      "posicion_album": 11,
+      "archivo_local": "11_galeria.mp4",
+      "sha256": "6c55c093f8274e856cb158e1d3eeb6226e2351bd6f37e6b27dc50b8fbd93b894",
+      "bytes": 4790169,
+      "ancho": 392,
+      "alto": 850,
+      "duracion_aproximada_s": 29.731
+    },
+    {
+      "posicion_album": 12,
+      "archivo_local": "12_galeria.jpeg",
+      "sha256": "37960769cba4d2c76d79c7d7b7c6600abf317112a00a3c8cdc26a1a43859b52f",
+      "bytes": 68693
+    },
+    {
+      "posicion_album": 13,
+      "archivo_local": "13_galeria.jpeg",
+      "sha256": "dd59177d9906d709a0a66d6e1c12b97114a334f89b12cb4b366d421af6148dbe",
+      "bytes": 139236
+    }
+  ],
+  "copias_publicadas": [
+    {
+      "archivo": "videos/09_cuenta_desactivada_redactado.mp4",
+      "bytes": 813253,
+      "sha256": "e0fee0e3e418a8334e93e24e3f0e9b1231c734a8f9b4ce4064b116974d0f08c3"
+    },
+    {
+      "archivo": "videos/08_croquis_solo_consulta.mp4",
+      "bytes": 1550488,
+      "sha256": "5eaee8fb1626101865a963a192605902d38199c6f0c7eeb6366aaccacffea96c"
+    },
+    {
+      "archivo": "capturas/02_agenda_1700_completada_2304.jpeg",
+      "bytes": 188094,
+      "sha256": "0f4c6d663d92178653c067bc64d86728dfe8d814ac15fa74af3a7e93986153e8"
+    },
+    {
+      "archivo": "videos/07_conflicto_preparacion_offline.mp4",
+      "origen": "05_conflicto.mp4",
+      "bytes": 919902,
+      "sha256": "b54269723eac1aa83b919273aed68f9fdb5fe534049e914bff6290f71dd253ca",
+      "redaccion": "SSID de Wi-Fi en ajustes rapidos",
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/06_sincronizacion_automatica.mp4",
+      "origen": "06_sincronizacion.mp4",
+      "bytes": 392443,
+      "sha256": "3b65e3c640c1034e1ce1c867e8e8804ba269e8e5fb3d9c05712138a62f4ccfc2",
+      "redaccion": null,
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/05_cuatro_cambios_offline.mp4",
+      "origen": "07_galeria.mp4",
+      "bytes": 2295647,
+      "sha256": "078a11c880314050eb850463598af6bf5a838375b6311f78d9ad32bf9637d629",
+      "redaccion": "Nombre de la red en ajustes rapidos antes de cortar conexion",
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/08_altas_foto_y_notas_con_red.mp4",
+      "origen": "08_galeria.mp4",
+      "bytes": 3063099,
+      "sha256": "8c813a4e4d303d2cb7d76f7f27a18d6c48eb3b0ae1979703e66a027a7872e4f2",
+      "redaccion": null,
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/08_primera_trampa_mapa.mp4",
+      "origen": "09_galeria.mp4",
+      "bytes": 1093821,
+      "sha256": "6b60aef5781ce78c3873f1b40e202d12a708251089a19d572e8ee6ab2358a54d",
+      "redaccion": null,
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/04_marcador_y_whatsapp.mp4",
+      "origen": "10_galeria.mp4",
+      "bytes": 491258,
+      "sha256": "7eed5562500a70b456153011c7af2d61313a2820191136455550ca8c6822206d",
+      "redaccion": "Listas de contactos y conversaciones personales",
+      "audio_omitido": true
+    },
+    {
+      "archivo": "videos/03_agenda_y_navegacion_maps.mp4",
+      "origen": "11_galeria.mp4",
+      "bytes": 449946,
+      "sha256": "cc706a3f4fed430715922bd88c7171e3527c63601e7d70eb46a1c98424224241",
+      "redaccion": "Mapa con ubicacion actual del telefono; se conservan destino y panel de ruta en automovil",
+      "audio_omitido": true
+    },
+    {
+      "archivo": "capturas/02_detalle_agendada_2214.jpeg",
+      "origen": "12_galeria.jpeg",
+      "bytes": 68693,
+      "sha256": "37960769cba4d2c76d79c7d7b7c6600abf317112a00a3c8cdc26a1a43859b52f",
+      "redaccion": null
+    },
+    {
+      "archivo": "capturas/02_agenda_agendada_2207.jpeg",
+      "origen": "13_galeria.jpeg",
+      "bytes": 139236,
+      "sha256": "dd59177d9906d709a0a66d6e1c12b97114a334f89b12cb4b366d421af6148dbe",
+      "redaccion": null
+    }
+  ],
+  "fotogramas": [
+    {
+      "archivo": "capturas/09_fecha_panel_28_noviembre.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 5,
+      "mascaras_xyxy": [],
+      "sha256": "d6c7d855fbf3acfa47bfcb5254ef1b5ee7ce35554ff679794e7baf82fce6123f"
+    },
+    {
+      "archivo": "capturas/09_confirmacion_desactivar.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 16,
+      "mascaras_xyxy": [],
+      "sha256": "cd8df803367216873797a8ff350d2dacbf439fd6e5e52bed2dd9bd9462a1f52e"
+    },
+    {
+      "archivo": "capturas/09_equipo_inactivo.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 20,
+      "mascaras_xyxy": [
+        [
+          18,
+          335,
+          375,
+          510
+        ]
+      ],
+      "sha256": "32f001fd4672d0c3db77b35aeac3127f997533b18675b8d6ab734fda327b7e2c"
+    },
+    {
+      "archivo": "capturas/09_sesion_revocada_login.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 28,
+      "mascaras_xyxy": [
+        [
+          65,
+          528,
+          327,
+          584
+        ]
+      ],
+      "sha256": "167546c0772ded778949e0d559c722d42bf142c0beac37437369d3b323ec21c6"
+    },
+    {
+      "archivo": "capturas/09_ingreso_rechazado.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 56,
+      "mascaras_xyxy": [
+        [
+          65,
+          495,
+          327,
+          551
+        ]
+      ],
+      "sha256": "3118733c10bbe19867f24676784264dd785fe13447c2d7af03a880fdbfd19872"
+    },
+    {
+      "archivo": "capturas/09_confirmacion_reactivar.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 72,
+      "mascaras_xyxy": [],
+      "sha256": "bce4bddba0f8e0fcd8edce200a1a621315d7f8aa1e7357e85225ca34ede652e8"
+    },
+    {
+      "archivo": "capturas/09_equipo_reactivado.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 75,
+      "mascaras_xyxy": [
+        [
+          18,
+          335,
+          375,
+          510
+        ]
+      ],
+      "sha256": "4295f44f90cc9b54f3e59fc2eb12f94e12d9494fcd9265f5e70968223090fbbc"
+    },
+    {
+      "archivo": "capturas/09_nuevo_ingreso_agenda.png",
+      "origen": "01_cuenta_desactivada.mp4",
+      "segundo_del_original": 92,
+      "mascaras_xyxy": [],
+      "sha256": "389cbc5663076f9b7f3c6e615b88bf5f204ce6fcf7895ead32dad8f5a55aa663"
+    },
+    {
+      "archivo": "capturas/08_croquis_solo_consulta.png",
+      "origen": "02_galeria.mp4",
+      "segundo_del_original": 6,
+      "mascaras_xyxy": [],
+      "sha256": "f0eeb2d35d4640ed3fb25929e378a222a672521f3104bff69bde6a4709fa3378"
+    },
+    {
+      "archivo": "capturas/08_mapa_pin_cliente.png",
+      "origen": "02_galeria.mp4",
+      "segundo_del_original": 10,
+      "mascaras_xyxy": [],
+      "sha256": "63bf3ac7426d1f7d00d1e9f1e99959d81ea3707edf768109e0b5a63d07df09cb"
+    },
+    {
+      "archivo": "capturas/08_mapa_trampa_t04.png",
+      "origen": "02_galeria.mp4",
+      "segundo_del_original": 20,
+      "mascaras_xyxy": [],
+      "sha256": "41d32742b8ff9a15b268af3b10ac9087831ca7da583dac7b7ced0a424c92d758"
+    },
+    {
+      "archivo": "capturas/08_fotos_t03_t04.png",
+      "origen": "02_galeria.mp4",
+      "segundo_del_original": 27,
+      "mascaras_xyxy": [],
+      "sha256": "17341e8e55a70d2f30132d4a883b5bca5a436568ac8217e3c3319dc9083ad8d9"
+    },
+    {
+      "archivo": "capturas/03_google_maps_ruta.png",
+      "origen": "11_galeria.mp4",
+      "segundo_del_original": 20,
+      "mascaras_xyxy": [
+        [
+          0,
+          154,
+          392,
+          514
+        ]
+      ],
+      "sha256": "a2869df76b7bfacf660bdbef1ba701ad7572df5156977509eee4c7919131e341"
+    },
+    {
+      "archivo": "capturas/04_marcador_numero_prueba.png",
+      "origen": "10_galeria.mp4",
+      "segundo_del_original": 15,
+      "mascaras_xyxy": [],
+      "sha256": "6ef1aeea225e4a7cf9e9fe37a41cc0eb301afc8e1569590e638cab2884215a7d"
+    },
+    {
+      "archivo": "capturas/08_catalogo_plagas.png",
+      "origen": "08_galeria.mp4",
+      "segundo_del_original": 12,
+      "mascaras_xyxy": [],
+      "sha256": "817bbe9e2df73a07b9651ddc91ee45e9f6e5cc6b23c5b905d5a544aea03e0f84"
+    },
+    {
+      "archivo": "capturas/08_opciones_gps_mapa.png",
+      "origen": "08_galeria.mp4",
+      "segundo_del_original": 23,
+      "mascaras_xyxy": [],
+      "sha256": "ffeed6dcb90b79fa6e63843f45c17cd9e6ab17d2b0802e80565161d7599d50a9"
+    },
+    {
+      "archivo": "capturas/08_foto_t03_guardada.png",
+      "origen": "08_galeria.mp4",
+      "segundo_del_original": 50,
+      "mascaras_xyxy": [],
+      "sha256": "9b9490baeeb92964622ddf58a0eb5ce99cd6db69c1fab3552f9e234dd84df348"
+    },
+    {
+      "archivo": "capturas/08_t01_agregada.png",
+      "origen": "09_galeria.mp4",
+      "segundo_del_original": 20,
+      "mascaras_xyxy": [],
+      "sha256": "d62f31ddf3985d7993a4f5c08d2cf60738902ae38b015d9ce1e54a3fd4367e5e"
+    },
+    {
+      "archivo": "capturas/08_t01_confirmada.png",
+      "origen": "09_galeria.mp4",
+      "segundo_del_original": 25,
+      "mascaras_xyxy": [],
+      "sha256": "7f8862a5b01130fcc18c84827748ee4fabc532210d2a27bd641aecef8f543ee8"
+    },
+    {
+      "archivo": "capturas/05_activar_modo_avion.png",
+      "origen": "07_galeria.mp4",
+      "segundo_del_original": 13,
+      "mascaras_xyxy": [
+        [
+          0,
+          165,
+          200,
+          235
+        ]
+      ],
+      "sha256": "cc0e38ac42fbd8cda59f5a1b2c9c12c628dc9f2ee943edbf2d43c9126193e5ae"
+    },
+    {
+      "archivo": "capturas/05_inicio_visita_un_pendiente.png",
+      "origen": "07_galeria.mp4",
+      "segundo_del_original": 20,
+      "mascaras_xyxy": [],
+      "sha256": "8c6a8309df01e5757f8dc9829823cbb48f2aaf7d26509f721983b400b56b229b"
+    },
+    {
+      "archivo": "capturas/05_alta_t04_offline.png",
+      "origen": "07_galeria.mp4",
+      "segundo_del_original": 27,
+      "mascaras_xyxy": [],
+      "sha256": "b3e5a61456c82a461e24f028856f3b487736111c65f8fbead3b26235178f53aa"
+    },
+    {
+      "archivo": "capturas/05_foto_offline_tres_pendientes.png",
+      "origen": "07_galeria.mp4",
+      "segundo_del_original": 38,
+      "mascaras_xyxy": [],
+      "sha256": "cf5435d5d62fb010cee0bb964ee67f16464490f80183339922990b43cb664dfd"
+    },
+    {
+      "archivo": "capturas/05_cuatro_pendientes_y_notas.png",
+      "origen": "07_galeria.mp4",
+      "segundo_del_original": 60,
+      "mascaras_xyxy": [],
+      "sha256": "e8fd79f1152c1e19e9406577c2c8022501dabc5bde1c4aeb54d5c596b8d5df94"
+    },
+    {
+      "archivo": "capturas/06_cola_antes_reconexion.png",
+      "origen": "06_sincronizacion.mp4",
+      "segundo_del_original": 0,
+      "mascaras_xyxy": [],
+      "sha256": "c7da9d7faaba7788aebdb1e0da4b15c41274e4d28fad1a3d7e07e400f35b65d8"
+    },
+    {
+      "archivo": "capturas/06_enviando_cambios.png",
+      "origen": "06_sincronizacion.mp4",
+      "segundo_del_original": 24,
+      "mascaras_xyxy": [],
+      "sha256": "da981291e7bd6d892dc1dea91b4978ac37ac5fe880ce23f61626694f73f9ca78"
+    },
+    {
+      "archivo": "capturas/06_cola_finalizada.png",
+      "origen": "06_sincronizacion.mp4",
+      "segundo_del_original": 31,
+      "mascaras_xyxy": [],
+      "sha256": "536bed41ba826cbd3f456e9cf94f46caea7edb65d7a79d810c468712402b9462"
+    },
+    {
+      "archivo": "capturas/07_nota_conflicto_un_pendiente.png",
+      "origen": "05_conflicto.mp4",
+      "segundo_del_original": 36,
+      "mascaras_xyxy": [],
+      "sha256": "8199a08027bf962c9289a901c35eded9e35f0c37ee73c728f85e23d1a381a041"
+    },
+    {
+      "archivo": "capturas/08_reapertura_fotos_t03_t04.png",
+      "origen": "05_conflicto.mp4",
+      "segundo_del_original": 12,
+      "mascaras_xyxy": [],
+      "sha256": "d313f6e97a91066b0c8517d9e972cea3133cd674a43fcba080ae592caf9bbda2"
+    }
+  ],
+  "tratamiento": "Originales fuera de Git. Nombres numerados unicos por posicion en el album. Copias de video sin audio ni metadatos. Mascaras negras en contrasena, teclado y contactos de otras cuentas del video 1; en listas de chats del video 10 y mapa de ubicacion actual del video 11. En el video 5 se oculta el nombre de la red Wi-Fi. Las capturas llevan las mascaras indicadas. Se conservan estados, resultados y mensajes visibles. Los tiempos citados corresponden a cada archivo original.",
+  "conteo_originales": {
+    "videos_validos": 9,
+    "fotos": 3,
+    "total": 12
+  },
+  "pendientes": [
+    {
+      "posicion_album": 4,
+      "duracion_aproximada_s": 19,
+      "tema_probable": "Resolucion del conflicto, por confirmar al recuperar el video"
+    },
+    {
+      "posicion_album": 14,
+      "duracion_aproximada_s": 12,
+      "tema_probable": "Inicio y cierre de sesion, por confirmar al recuperar el video"
+    }
+  ],
+  "incidencia_descarga": "WhatsApp: No se pudo guardar. Revisa la conexion de tu telefono y vuelve a intentarlo. Reintento del video 4 tras confirmar Juan el Redmi conectado: mismo error. Archivos vacios excluidos.",
+  "resumen_archivos_repo": {
+    "videos": 9,
+    "fotos_originales": 3,
+    "fotogramas_extraidos": 29,
+    "imagenes_totales": 32
+  }
+}

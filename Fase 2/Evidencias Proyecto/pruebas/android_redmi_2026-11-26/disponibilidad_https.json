@@ -1,0 +1,24 @@
+{
+  "fecha_hora_chile": "2026-11-26T20:29:33.946195-03:00",
+  "verificacion_desde": "PC",
+  "panel_url": "https://killbichos-panel.duckdns.org/",
+  "panel_http": 200,
+  "api_url": "https://killbichos-api.duckdns.org",
+  "api_health_http": 200,
+  "api_health": {
+    "status": "ok"
+  },
+  "bundles_panel": [
+    {
+      "archivo": "/assets/index-CLhfNX7t.js",
+      "http": 200,
+      "api_https_detectada": true,
+      "sha256": "85d9e91eddcdc7d10fedfd20b19cb5b9be0891ac7cdd35646e7dd587b2fdb3a2"
+    }
+  ],
+  "api_compilada_apk": "https://killbichos-api.duckdns.org",
+  "apk_sha256": "cf18c16974ff4f5f0041ffa15fbf02750980f93a35124c04e0ee05d89cd3e08e",
+  "panel_y_apk_misma_url_api": true,
+  "commit_backend_servidor": "Por confirmar con Javier",
+  "alcance": "Disponibilidad y URL pública compartida. El commit del backend no está expuesto por health."
+}
