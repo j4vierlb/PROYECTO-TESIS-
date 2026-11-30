@@ -1,0 +1,77 @@
+{
+  "fecha_revision": "2026-11-29",
+  "rama": "juan",
+  "identidad_git": {
+    "nombre": "juborquez",
+    "correo": "ju.borquezb@duocuc.cl"
+  },
+  "enlaces_nuevos_verificados": 222,
+  "referencias_con_hash_verificado": 41,
+  "originales_validos": 12,
+  "originales_con_hash_verificado": 12,
+  "originales_con_hash_distinto": 12,
+  "posiciones_recuperadas": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "originales_pendientes": [
+    4,
+    14
+  ],
+  "videos": [
+    {
+      "archivo": "03_agenda_y_navegacion_maps.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "04_marcador_y_whatsapp.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "05_cuatro_cambios_offline.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "06_sincronizacion_automatica.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "07_conflicto_preparacion_offline.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "08_altas_foto_y_notas_con_red.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "08_croquis_solo_consulta.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "08_primera_trampa_mapa.mp4",
+      "decodificacion_completa": true
+    },
+    {
+      "archivo": "09_cuenta_desactivada_redactado.mp4",
+      "decodificacion_completa": true
+    }
+  ],
+  "capturas": 32,
+  "desglose_imagenes": {
+    "fotos_originales": 3,
+    "fotogramas_extraidos": 29
+  },
+  "errores": [],
+  "nota": "Verificacion de documentacion y medios. No se ejecutaron suites de la aplicacion ni se validaron los logs del servidor. Los archivos de cero bytes de intentos fallidos se conservan fuera del repo y de la carpeta de originales validos.",
+  "alcance_enlaces": "Enlaces locales de los documentos y registros incluidos en esta entrega del 29/11."
+}

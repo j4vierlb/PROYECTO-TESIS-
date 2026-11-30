@@ -93,3 +93,37 @@ La sesión con Rodrigo dispone de un
 y del acta preparada. La solicitud se gestiona por Juan. Su aporte al informe
 final cubre panel, Android, documentación y pruebas en su
 [aporte al informe 2.6](../../../Evidencias%20Individuales/Informe_final_Panel_Android_Pruebas_Borquez_Juan.md).
+
+## Seguimiento del 24 de noviembre de 2026
+
+La PR #67 está integrada en `aa648eb`. Se actualizaron las tablas del
+[recorrido físico](recorrido_redmi.md) y de [validación remota](validacion_servidor.md)
+con la evidencia del 13 y 14/11. Las URL del panel y la API ya están disponibles.
+El restablecimiento por correo, SRV-11, figura como No aplica al despliegue
+evaluado porque Javier informó que SMTP no está configurado.
+
+La [nueva preparación Android](../android_servidor_2026-11-24/README.md)
+registra 205/205 pruebas Flutter, el APK `1.0.0+7` para el servidor HTTPS y el
+guion de seis cambios offline. También deja preparados el recorrido de Chrome
+del Redmi, el QR remoto y los casos de interrupción de envío y visita cerrada.
+Los resultados físicos nuevos y la revisión de logs de Javier siguen pendientes.
+
+## Revisión del Redmi al 29 de noviembre de 2026
+
+La [sesión del Redmi](../android_redmi_2026-11-26/README.md) usa el APK `1.0.0+7`
+contra HTTPS. Nueve videos y tres fotos recuperados acreditan agenda, navegación,
+marcador, trampas con foto, reapertura, cuatro cambios offline y envío automático.
+Cerca de 00:24 del video 6 aparece Enviando cambios; cerca de 00:31 desaparece la
+franja. Las consultas del servidor corroboran estado, nota, T-04 y foto.
+Orden, aplicación única y reintentos quedan pendientes de logs.
+
+La [revisión por archivo](../android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md)
+identifica catálogo de plagas y subtítulos en el APK nuevo y el resultado de
+cuenta desactivada del 28/11. Chrome del Redmi permite operar desactivar/reactivar
+en Equipo; faltan las demás secciones y formularios. Los videos 4 y 14, de
+resolución de conflicto y login/logout, todavía no se pudieron recuperar.
+Se conserva el relato de Juan y el estado final de la API con su alcance.
+
+El [anexo del plan 07](../../Evidencias%20de%20documentacion/07_Anexo_Pruebas_Android_2026-11-29.md)
+actualiza AND-01 a AND-06 y WEB-FIS-01/02. La versión de Android sigue por
+confirmar. Los antecedentes del 05/11, 14/11 y 24/11 conservan sus fechas.

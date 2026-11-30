@@ -493,3 +493,51 @@ No se reescribió el historial de la PR. SHA-256 del APK local actual:
 `4615ae8a2c7750ef841153def9b2efe791460aba1b6e6d804b96cd2f0ed31823`.
 La nueva compilación no se instaló ni probó en emulador o teléfono en esta
 revisión: las pruebas de widgets y servicios son automatizadas con mocks.
+
+## Preparación del Redmi para el servidor el 24 de noviembre de 2026
+
+El APK de prueba `1.0.0+7` se compiló en modo release para `arm64-v8a`, con
+`API_BASE_URL=https://killbichos-api.duckdns.org` y `MAPS_ENABLED=true`. Usa el
+mismo certificado de desarrollo que el APK `1.0.0+6` entregado a Juan. Se
+verificaron paquete, versión, URL compilada, presencia de Maps y firma. Las
+205 pruebas de Flutter terminaron aprobadas.
+
+El [registro del 24/11](../pruebas/android_servidor_2026-11-24/README.md)
+contiene el hash del APK y el recorrido preparado. La prueba física del APK
+nuevo y la confirmación de los seis cambios offline en los logs del servidor
+quedan por ejecutar. Las tablas y notas anteriores conservan sus fechas de
+prueba originales. Los resultados del Redmi del 13 y 14/11 se consultan en
+[su bitácora](../pruebas/cierre_fase2_2026-11-05/recorrido_redmi.md).
+
+## Seguimiento físico del Redmi revisado el 29 de noviembre de 2026
+
+Juan confirmó el APK `1.0.0+7`. El [registro del ensayo](../pruebas/android_redmi_2026-11-26/README.md)
+y la [revisión visual](../pruebas/android_redmi_2026-11-26/Revision_evidencias_2026-11-29.md)
+recogen las pruebas del 26/11 y la cuenta desactivada del 28/11. Se recuperaron
+12 originales válidos: nueve videos y tres fotos. Las copias del repositorio
+son nueve videos y 32 imágenes, que incluyen 29 fotogramas derivados.
+
+Las grabaciones acreditan agenda con visita a las 17:00, apertura de Google Maps
+en la vista de ruta y del marcador, alta de trampas, catálogo actualizado de
+plagas, fotografía y reapertura del croquis. Se ven las opciones GPS/mapa; el
+recorrido usa el mapa y no mide precisión GPS. Una visita completada ofrece
+consulta del croquis con sus fotos y subtítulos.
+
+El ensayo principal tiene cuatro cambios offline: inicio de visita, alta de un
+cebadero, foto y nota. El video acredita los cuatro pendientes y el envío
+automático: cerca de 00:24 aparece Enviando cambios y cerca de 00:31 desaparece
+la franja. Juan reportó aproximadamente 20 s. Las consultas antes/después
+corroboran estado, nota, nueva T-04 y foto. Aplicación única, orden y reintentos
+siguen pendientes de los logs de Javier; no se cortó la red a mitad de un envío.
+
+Se registró una nota offline para el conflicto y el cierre de la visita desde
+la API del panel. El estado final Completada está corroborado. El aviso de
+conflicto y cero pendientes fueron reportados por Juan; el video 4 todavía no
+se pudo recuperar. También falta el video 14 del login/logout manual.
+
+El video del 28/11, 23:03–23:04, muestra desactivar/reactivar en Chrome del
+Redmi, regreso de la app al login, rechazo de ingreso y acceso recuperado.
+El HTTP requiere logs. Chrome tiene prueba parcial de Agenda y Equipo; los
+otros formularios necesitan evidencia. La versión de Android y el commit del
+backend todavía están por confirmar. Las copias publicadas ocultan contraseña,
+conversaciones personales y ubicación actual; omiten audio y mantienen hashes.
